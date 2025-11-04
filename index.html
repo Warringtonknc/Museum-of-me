@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<!-- day one, to do: add remaining avatar images-->
+
+<head>
+    <title> Museum of me</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <span class="logo-sm">Museum of</span>
+            <span class="logo-lrg">ME</span>
+        </a>
+        <nav>
+            <ul class="primary-nav">
+                <li><a href="current.html">Current stats</a></li>
+                <li><a href="archive.html">Archive</a></li>
+                <li><a href="logs.html">Logs</a>
+                <li></li>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="purple-bkg">
+        <h1>Frequently Used Items</h1>
+        <div class="wrapper">
+            <div class="grid-parent-slider">
+                <div><model-viewer src="controller scan.glb" auto-rotate camera-controls>
+                    </model-viewer>
+                </div>
+                <div>
+                    <h2>Controller</h2>
+                    <p>
+                        My Playstation Controller. A birthday present that
+                        I use to play a lot of my favourite games.
+                        These games include Dark Souls 3,
+                        Elden Ring, and Guilty Gear: Strive.
+                    </p>
+                    <a href="#" class="button">Button</a>
+                </div>
+            </div>
+            <div class="grid-parent-slider">
+                <div><model-viewer src="glasses scan.glb" auto-rotate camera-controls>
+                    </model-viewer>
+                </div>
+                <div>
+                    <h2>Glasses</h2>
+                    <p>
+                        My glasses that I wear every morning before put in my contacts
+                        and every night after I take my contacts out
+                    </p>
+                    <a href="#" class="button">Button</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="yellow-bkg">
+        <h1>Places I Am</h1>
+        <p>University of Lethbridge</p>
+        <iframe src="https://www.google.com/maps/d/embed?mid=128QMUtvjE8AwDzIYmWMKWmD3gYwb56g&ehbc=2E312F" width="640"
+            height="480">
+        </iframe>
+
+    </section>
+    <section class="pink-bkg">
+        <h1>People I See</h1>
+        <div class="wrapper">
+            <div class="grid-parent-3">
+                <div>
+                    <h2>-Christina-</h2>
+                    <img src="Rectangle2.png" alt="Christina avatar">
+                </div>
+                <div>
+                    <h2>-Gabriel-</h2>
+                    <img src="Rectangle1.png" alt="Gabriel avatar">
+                </div>
+                <div>
+                    <h2>-Mason-</h2>
+                    <img src="Rectangle3.png" alt="Mason avatar">
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+    <section class="green-bkg">
+
+        <h1>Things I Hear</h1>
+        <div class="wrapper">
+            <div class="grid-parent-2">
+                <div>
+                    <div class="audio-card">
+                        <p>Let Down - Radiohead</p>
+                        <img src="waveform.png" alt="audio waveform">
+                        <audio controls>
+                            <source src="let-down.mp3" type="audio/mp3">
+                        </audio>
+                    </div>
+                </div>
+                <div>
+                    <div class="audio-card">
+                        <p>Cry - Cigarettes After Sex</p>
+                        <img src="waveform.png" alt="audio waveform">
+                        <audio controls>
+                            <source src="cigarettes-after-sex.mp3" type="audio/mp3">
+                        </audio>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <div>
+            <p></p>
+        </div>
+        <div class="wrapper">
+            <div class="grid-parent-2">
+                <div>
+                    <div class="audio-card">
+                        <p>Frailty - Violent Vira</p>
+                        <img src="waveform.png" alt="audio waveform">
+                        <audio controls>
+                            <source src="frailty.mp3" type="audio/mp3">
+                        </audio>
+                    </div>
+                </div>
+                <div>
+                    <div class="audio-card">
+                        <p>"How did you sleep?"</p>
+                        <img src="waveform.png" alt="audio waveform">
+                        <audio controls>
+                            <source src="cat_meow.mp3" type="audio/mp3">
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+        </div>
+    </section>
+
+</body>
+
+</html>

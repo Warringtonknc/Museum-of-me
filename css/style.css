@@ -1,0 +1,188 @@
+/* always include at the top of css */
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    min-height: 100vh;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* end always include */
+header {
+    padding: 30px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.primary-nav {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+.logo {
+    text-decoration: none;
+    color: #3b3b3b;
+    display: flex;
+    align-items: center;
+}
+
+.logo-sm {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 26px;
+    font-weight: 600;
+    width: 120px;
+    text-align: right;
+}
+
+.logo-lrg {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 83px;
+    font-weight: 600;
+}
+
+iframe {
+    width: 100%;
+    height: 75vh;
+}
+
+.wrapper {
+    max-width: 1275px;
+    margin: auto;
+}
+
+model-viewer {
+    width: 100%;
+    height: 40vh;
+}
+
+.grid-parent-slider {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+}
+
+.grid-parent-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 25px;
+}
+
+.grid-parent-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 25px;
+    align-items: center;
+}
+
+.audio-card {
+    background-color: #FFB7B2;
+    padding: 5px 10px;
+}
+
+.purple-bkg {
+    background-color: #A7ACC5;
+    padding: 80px;
+}
+
+.yellow-bkg {
+    background-color: #ffd99d;
+    padding: 80px;
+}
+
+.green-bkg {
+    background-color: #c4ff9d;
+    padding: 80px;
+}
+
+.pink-bkg {
+    background-color: #ff9ded;
+    padding: 80px;
+}
+
+
+
+h2 {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 24px;
+    font-weight: 500;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 32px;
+    font-weight: 600;
+    font-style: normal;
+}
+
+p {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 16px;
+    font-weight: 500;
+    font-style: normal;
+}
+
+q {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 16px;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.ibm-plex-mono-semibold {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.ibm-plex-mono-bold {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.ibm-plex-mono-regular-italic {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.ibm-plex-mono-medium-italic {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+
+.ibm-plex-mono-bold-italic {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+
+
+.button {
+    text-decoration: none;
+    color: #000;
+    background: #FFB7B2;
+    padding: 8px 15px;
+    display: inline-block;
+    border-radius: 27px;
+    transition: background-color .5s;
+}
+
+.button:hover {
+    background: #fbcac6;
+}
